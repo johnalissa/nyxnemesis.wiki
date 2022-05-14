@@ -1,0 +1,5 @@
+ This Author is quite certain that the male half of the population will be uninterested in the following portion of the column, so you are all given leave to skip to the next section. However, for the ladies, let This Author be the first to inform you that the Bridgerton family was recently sucked into the battle of the maids that has been waging all season between Lady Penwood and Mrs. 
+Featherington. It seems that the maid attending to the daughters Bridgerton has defected to the Penwoods, replacing the maid who fled back to the Featherington household after Lady Penwood forced her to polish three hundred pairs of shoes. 
+  And in other Bridgerton news, Benedict Bridgerton is most definitely back in London. It seems he took ill while in the country and extended his stay. One wishes that there were a more interesting explanation (especially when one is, like This Author, dependent upon interesting stories to earn one's living), but sadly, that is all there is to it. 
+
+  LADY WHISTLEDOWN'S SOCIETY PAPERS,14 MAY 1817
